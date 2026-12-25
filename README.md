@@ -1,4 +1,4 @@
-# Laravel 12 透過使用者介面查看使用者活動
+# Laravel 13 透過使用者介面查看使用者活動
 
 引入 haruncpi 的 laravel-user-activity 套件來擴增透過使用者介面查看使用者活動，幫助使用美觀，響應迅速且易於使用的使用者介面輕鬆地查看應用程式使用者活動。
 
@@ -16,17 +16,17 @@ $ composer install
 ```sh
 $ php artisan key:generate
 ```
-- 執行安裝 package.json 中列出的所有套件。
-```sh
-$ npm install
-```
-- 執行打包所有靜態資源。
-```sh
-$ npm run build
-```
 - 執行 __Artisan__ 指令的 __migrate__ 來執行所有未完成的遷移。
 ```sh
 $ php artisan migrate
+```
+- 執行安裝 Vite 和 Laravel 擴充套件引用的依賴項目。
+```sh
+$ npm install
+```
+- 執行正式環境版本化資源管道並編譯。
+```sh
+$ npm run build
 ```
 - 在瀏覽器中輸入已定義的路由 URL 來訪問，例如：http://127.0.0.1:8000。
 - 你可以經由 `/register` 來進行註冊。
@@ -36,5 +36,5 @@ $ php artisan migrate
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/DEdCudZ.png)
+![](https://i.imgur.com/OtHuIuK.png)
 > 查看使用者登入帳號及存取類型之紀錄
